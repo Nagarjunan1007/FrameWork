@@ -5,7 +5,7 @@ import userCred from '../test-data/data.json'
 import "../hooks/hooks.js"
 import { config } from '../config/envConfig.js';
 
-test.only('Sauce Demo Inventory', async({page})=>{
+test('Sauce Demo Inventory', async({page})=>{
 
     let login = new LoginPage(page);
     let invent = new Inventory(page);
